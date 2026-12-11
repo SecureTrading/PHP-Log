@@ -6,6 +6,7 @@ A helper package used by other Secure Trading packages.
 
 | Version | Changes                        |
 |---------|--------------------------------|
+| 4.0.3   | PHP 8.1 Compatibility Revert   |
 | 4.0.2   | phpunit update                 |
 | 4.0.1   | Test fix.                      |
 | 4.0.0   | PHP 8.1+ compatibility.        |
@@ -17,6 +18,7 @@ A helper package used by other Secure Trading packages.
 
 | Version | Changes               |
 |---------|-----------------------|
+| 4.0.3   | PHP 8.1 - 8.2         |
 | 4.0.2   | PHP 8.2               |
 | 4.0.1   | PHP 8.1 - PHP 8.2     |
 | 4.0.0   | PHP 8.1 - PHP 8.2     |
